@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+body{
+    background-color: beige;
+    color: black;
+    line-height: 1.6;
+}
+.hero{
+    background: url(l.jpg);
+    background-size: cover;
+    background-position: center;
+    color: rgb(255, 0, 0);
+    text-align: center;
+    padding: 100px 20px;
+}
+.hero h1{
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.btn{
+    background-color: rgb(60, 255, 0);
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: o.3s;
+}
+.btn:hover{
+     background-color: rgb(72, 209, 219);
+   transform: scale(1.1);
+}
+.features{
+    display: flex;
+    gap: 40px;
+    background-color: white;
+    padding: 40px 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.feature{
+    background-color: rgb(252, 209, 216);
+    border-radius: 10px;
+    padding: 20px;
+    width: 370px;
+    text-align: center;
+}
+.feature h3{
+   color: red;
+    margin-bottom: 10px;
+}
+footer{
+    background-color: blueviolet;
+    padding: 20px;
+    color: white;
+    margin-top: 40px;
+    text-align: center;
+}
+.sp{
+    text-align: center;
+    background-color: rgb(159, 252, 39);
+    padding: 40px 20px;
+    margin: -50px auto 40px;
+    max-width: 600px;
+    border-radius: 10px;
+}
+.sp h2{
+    margin-bottom: 10px;
+    color: rgb(17, 0, 255);
+}
+.sp p{
+    margin-bottom: 20px;
+    color: rgb(0, 0, 0);
+}
+form{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+input[type='email']{
+    padding: 10px;
+    width: 250px;
+    border: 2px solid green;
+    border-radius: 25px;
+    outline: none;
+}
+input[type='submit']{
+    background-color: rgb(42, 110, 165);
+    color: rgb(255, 255, 255);
+    border-radius: 25px;
+    border: none;
+    padding: 10px 25px;
+    cursor: pointer;
+}
+input[type='submit']:hover{
+    background-color: blue;
+    transition: 1.7s;
+}
